@@ -1,0 +1,1 @@
+window.HK_LATEST = {"cycle": "2026120506", "ens": ["aifsens", "deepmind", "ifsens"], "by": {"aifsens": "2026120506", "deepmind": "2026120506", "era5": "2007080412", "gefs": "2006080300", "ifsens": "2026120506", "pangu": "2022103012", "tigge": "2024111212"}, "quiet": ["deepmind"]};
