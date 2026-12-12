@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><script src="theme.js"></script>
+<title>What's new, Hong Kong typhoon signal forecasts</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 fill=%27%2314171a%27/%3E%3Crect x=%273%27 y=%274%27 width=%2710%27 height=%272%27 fill=%27%23f0a23a%27/%3E%3Crect x=%273%27 y=%277%27 width=%277.5%27 height=%272%27 fill=%27%23f05a82%27/%3E%3Crect x=%273%27 y=%2710%27 width=%275%27 height=%272%27 fill=%27%23b08ae8%27/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.json">
+<meta name="description" content="The most important changes to this site, week by week.">
+<style>
+:root{
+ --bg:#edf1f4;--card:#fff;--soft:#e3e9ee;--ink:#13202b;--mut:#55636f;--line:#d3dbe2;--link:#1a5ea8;
+ --r10:#fbe1e4;--r9:#fdf0cf;--fc:#1a5ea8;--fcbg:#e3eefa;--no3:#d98c1a;--no8:#cc2255;--no9:#7f0000;--no10:#54278f;
+ --shadow:0 1px 2px rgba(19,32,43,.06),0 12px 32px rgba(19,32,43,.09);
+ --disp:"Barlow Condensed","Roboto Condensed","Arial Narrow",sans-serif;
+ --body:"Barlow",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang HK","Noto Sans TC",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#0f1923;--card:#16222e;--soft:#1c2a37;--ink:#e2e9ef;--mut:#93a3b1;--line:#273746;--link:#8cbcff;
+ --r10:#3a1f26;--r9:#3a3220;--fc:#8cbcff;--fcbg:#17304a;--no3:#f0a23a;--no8:#f05a82;--no9:#ffc6b8;--no10:#b08ae8;
+ --shadow:0 1px 0 rgba(255,255,255,.03);color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#0f1923;--card:#16222e;--soft:#1c2a37;--ink:#e2e9ef;--mut:#93a3b1;--line:#273746;--link:#8cbcff;
+ --r10:#3a1f26;--r9:#3a3220;--fc:#8cbcff;--fcbg:#17304a;--no3:#f0a23a;--no8:#f05a82;--no9:#ffc6b8;--no10:#b08ae8;
+ --shadow:0 1px 0 rgba(255,255,255,.03);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px}
+.mast{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;padding:24px 0 14px}
+.mast .name{font:700 clamp(24px,3vw,30px)/1.05 var(--disp);color:var(--ink);text-decoration:none}
+.mast nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;font-weight:400}
+.mast nav a{color:var(--ink);text-decoration:none}
+.mast nav a:hover,.mast nav a[aria-current]{color:var(--link);text-decoration:underline}
+h1{margin:10px 0 6px;font:700 36px/1.02 var(--disp);text-wrap:balance}
+.kicker{margin:0;font:700 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.lead{margin:0 0 16px;color:var(--mut);max-width:70ch}
+.fc{background:var(--fcbg);border:1px solid var(--fc);border-radius:14px;padding:12px 16px;margin:0 0 14px;max-width:760px}
+.fc b{color:var(--ink)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:0 0 12px}
+.seg{display:inline-flex;flex-wrap:wrap;gap:2px;padding:3px;background:var(--soft);border-radius:12px}
+.seg button{border:0;background:transparent;border-radius:9px;padding:6px 12px;font:400 15px var(--body);color:var(--mut);cursor:pointer}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.16)}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
+th{font:700 13px/1.25 var(--body);color:var(--mut);background:var(--soft);vertical-align:bottom;white-space:normal}
+table.nar{min-width:0}table.nar td,table.nar th{padding:7px 7px}table.nar td.l{white-space:normal}table.nar .sg{min-width:0;margin-left:4px}
+td.l,th.l{text-align:left}
+tr.s10 td{background:var(--r10)} tr.s9 td{background:var(--r9)}
+tr.fc td{background:var(--fcbg);font-weight:700;font-size:17px;border-top:2px solid var(--fc);border-bottom:2px solid var(--fc)}
+tr.me td{font-weight:700}
+.sg{display:inline-block;min-width:44px;padding:1px 7px;border-radius:999px;font:700 13px/1.6 var(--body);color:#fff}
+.sg3{background:var(--no3)}.sg8{background:var(--no8)}.sg9{background:var(--no9)}.sg10{background:var(--no10)}.sgf{background:var(--fc)}
+.mut{color:var(--mut);font-weight:400}
+.note{color:var(--mut);font-size:15px;margin:10px 0 0;max-width:80ch}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mut);margin:10px 0 0}
+.key i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;border:1px solid var(--line)}
+main{padding:6px 0 48px}
+.rkrough{font-size:13px;font-weight:700;color:var(--mut);border:1px solid var(--mut);border-radius:6px;padding:0 4px;margin-left:4px;vertical-align:1px}.rkold{margin-left:10px;border:2px solid var(--link);color:var(--link);background:transparent;border-radius:10px;padding:6px 13px;font-weight:700;cursor:pointer}.rkold.on{background:var(--link);color:var(--card)}
+:root{--bg:#fff;--card:#fff;--soft:#eff0f1;--ink:#14171a;--mut:#5a6168;--line:#d8dbde;--link:#0a55a3;--raise:#fff;--shadow:none;--band:#14171a;--bandink:#fff;
+ --body:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang HK","Segoe UI","Noto Sans HK","Noto Sans TC","Microsoft JhengHei",Roboto,Arial,sans-serif;
+ --disp:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang HK","Segoe UI","Noto Sans HK","Noto Sans TC","Microsoft JhengHei",Roboto,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1012;--card:#0e1012;--soft:#1b1e21;--ink:#eceef0;--mut:#9aa1a8;--line:#2c3136;--link:#7db4ff;--raise:#2c3136;--shadow:none;--band:#000;--bandink:#fff}}
+:root[data-theme="dark"]{--bg:#0e1012;--card:#0e1012;--soft:#1b1e21;--ink:#eceef0;--mut:#9aa1a8;--line:#2c3136;--link:#7db4ff;--raise:#2c3136;--shadow:none;--band:#000;--bandink:#fff}
+b,strong{font-weight:700}
+.mast{padding:0 0 10px;gap:8px 24px}
+.mast .name{flex-basis:100%;display:block;margin:0;padding:13px 0 12px;font:700 18px/1.3 var(--body);letter-spacing:0;color:var(--bandink);background:var(--band);
+ box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+.mast nav{flex:1 1 auto;gap:8px 20px;font-size:15px;padding-top:2px}
+.mast nav a:hover{color:var(--link)}
+.mast nav a[aria-current]{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+@media (max-width:760px){.mast .name{padding:12px 0 11px;font-size:17px}}
+h1{font:700 36px/1.12 var(--body);letter-spacing:0}
+h2{font:700 22px/1.2 var(--body);letter-spacing:0}
+h3{font:700 17px/1.25 var(--body)}
+.kicker{letter-spacing:0;text-transform:none;font:700 15px/1.2 var(--body)}
+.seg{padding:0;gap:6px;background:none;border-radius:0}
+.seg button{border:1px solid var(--line);border-radius:3px;color:var(--mut);background:var(--bg)}
+.seg button.on{background:var(--bg);border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);color:var(--ink);font-weight:700}
+h1{margin:14px 0 6px}
+.fc{border-radius:3px}
+.tw{background:none;border:0;border-top:2px solid var(--ink);border-radius:0;box-shadow:none}
+th{background:none;border-bottom:1px solid var(--ink)}
+.sg{border-radius:2px;min-width:0}
+.rkold{border-radius:3px;border-width:1px;margin-left:0}
+.rkrough{border-radius:2px}
+.key i{border-radius:0}
+.views{display:flex;flex-wrap:wrap;gap:4px 24px;margin:6px 0 14px;border-bottom:1px solid var(--line)}
+.views a{padding:9px 0 8px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--mut);text-decoration:none;font-weight:700;font-size:15px}
+.views a:hover{color:var(--ink)} .views a[aria-current]{color:var(--ink);border-bottom-color:var(--ink)}
+
+.wrap{max-width:1060px}
+body{font-size:16px}
+.mast .name{font:700 17px/1.3 var(--body);letter-spacing:0}
+.mast nav{font-size:15px;font-weight:400}
+.mast nav a[aria-current]{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+h1{font:700 36px/1.15 var(--body);letter-spacing:0}
+h2,h3{letter-spacing:0}
+
+@media (max-width:760px){.mast .name{font:700 16px/21px var(--body)} h1{font-size:28px}}
+
+.mast{display:block;padding:0;margin:0 0 14px;gap:0}
+.mast .band{display:flex;flex-wrap:nowrap;align-items:center;gap:0 22px;min-height:48px;background:var(--band);color:var(--bandink);
+ box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+.mast .name{flex:0 1 auto;display:block;margin:0 auto 0 0;padding:12px 0;font:700 17px/1.25 var(--body);letter-spacing:0;color:var(--bandink);
+ background:none;box-shadow:none;clip-path:none;text-decoration:none}
+.mast nav{display:flex;flex:none;flex-wrap:nowrap;align-items:stretch;gap:0 22px;padding:0;font-size:15px;font-weight:400}
+.mast nav a{color:var(--bandink);text-decoration:none;padding:14px 0 11px;border-bottom:3px solid transparent;font-weight:400;white-space:nowrap}
+.mast nav a:hover{color:var(--bandink);text-decoration:none;border-bottom-color:#7b8188}
+.mast nav a[aria-current]{color:var(--bandink);font-weight:700;text-decoration:none;border-bottom-color:var(--bandink)}
+.mast nav a.tour{color:var(--bandink)}
+.mast .langsw,.mast .themesw,.mast .menu{position:static;flex:none;font:400 15px/1.2 var(--body);color:var(--bandink);background:none;border:1px solid #7b8188;border-radius:3px;
+ padding:5px 10px;text-decoration:none;cursor:pointer}
+.mast .menu{display:none}
+.mast .research{margin:0;padding:6px 0;max-width:none;font-size:13px;line-height:1.4;color:var(--ink);background:var(--soft);
+ box-shadow:0 0 0 100vmax var(--soft);clip-path:inset(0 -100vmax)}
+@media (max-width:860px){
+ .mast .band{flex-wrap:wrap;gap:0 10px;min-height:52px}
+ .mast .name{font-size:15px;line-height:1.25;max-width:13em;padding:8px 0}
+ .mast nav{display:none;order:9;flex:1 0 100%;flex-direction:column;gap:0;border-top:1px solid #3a3f45}
+ .mast.open nav{display:flex}
+ .mast nav a{padding:12px 0;border-bottom:1px solid #3a3f45;font-size:17px}
+ .mast nav a:last-child{border-bottom:0}
+ .mast nav a[aria-current]{border-bottom-color:#3a3f45}
+ .mast .menu{display:inline-block}
+}
+
+.sg{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;padding:0 5px;border-radius:0;font:700 13px/1 var(--body);color:#fff;vertical-align:middle}
+.sg3{color:#14171a} .sgf{background:none;color:var(--fc);box-shadow:inset 0 0 0 1px var(--fc)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sg:not(.sgf){color:#0e1012}}
+:root[data-theme="dark"] .sg:not(.sgf){color:#0e1012}
+tr.s10 td,tr.s9 td{background:none}
+</style>
+<style>
+ .upd{max-width:760px} .upd .lede{color:var(--mut);margin:6px 0 18px}
+ .upd section{border-top:1px solid var(--line);padding:14px 0 6px}
+ .upd h2{font-size:17px;margin:0 0 8px} .upd ol{margin:0 0 6px;padding-left:22px} .upd li{margin:0 0 6px;line-height:1.5}
+</style>
+<meta name="apple-mobile-web-app-title" content="HK signals"><meta property="og:type" content="website"><meta property="og:site_name" content="Hong Kong typhoon signal forecasts"><meta property="og:locale" content="en_GB"><meta property="og:title" content="What&#x27;s new, Hong Kong typhoon signal forecasts"><meta property="og:description" content="The most important changes to this site, week by week."><meta property="og:url" content="https://t8chance.github.io/site/updates.html"><meta property="og:image" content="https://t8chance.github.io/site/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What&#x27;s new, Hong Kong typhoon signal forecasts"><meta name="twitter:card" content="summary_large_image"><style>html.demo .langsw{display:none}</style></head>
+<body>
+<div class="wrap">
+<header class="mast"><div class="band"><a class="name" href="index.html">Hong Kong typhoon signal forecasts</a><nav aria-label="pages"><a href="index.html">Forecasts</a><a href="guide.html" class="tour">Tour</a><a href="verify.html">How good is it?</a><a href="ranking.html">Storm ranking</a><a href="updates.html" aria-current="page">What's new</a><a href="ideas.html">Ideas</a></nav><a id="langsw" class="langsw" href="updates-zh.html" lang="zh-Hant">中文</a><button class="menu" type="button" aria-expanded="false" onclick="var m=this.closest('.mast');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))">Menu</button></div><p class="research">Research output. The Hong Kong Observatory is the only authority for actual signals.</p></header>
+<main id="main" class="upd">
+<h1>What's new</h1>
+<p class="lede">The most important changes to this site each week, newest first.</p>
+<div id="upd" translate="no"></div>
+</main>
+</div>
+<script>
+(function(){const U=[{"wk": "2026-12-07", "items": [["The forecast now shows Signal No. 1 too, with its chance and when it is expected. When most forecast members give it, it becomes the headline.", "新增一號戒備信號預報，顯示其機會率及預計生效時段。若過半數集合預報成員預測會發出一號信號，會以大字顯示。"], ["Every chart and table that shows No. 3, No. 8 and No. 10 now shows No. 1 too. “How good is it?” also checks the No. 1 forecasts against HKO’s own signals.", "所有顯示三號、八號及十號信號的圖表，現時亦會一併顯示一號信號。「預報表現」頁亦會將一號信號的預報與天文台實際發出的信號比較。"]]}, {"wk": "2026-11-30", "items": [["No. 10 is now shown once 4 in 10 forecast members give it, so it shows earlier.", "調整十號信號的顯示方式，當約四成集合預報成員預測會發出十號信號時，便會以大字顯示，讓用戶更早留意相關風險。"], ["“How good is it?” now shows how often each forecast missed a signal.", "「預報表現」新增各預報的漏報次數。"], ["ECMWF re-run forecasts up to 12 November 2025 are added, including Ragasa, Mitag, Matmo and Fengshen.", "新增截至2025年11月12日的 ECMWF 重新計算預報，涵蓋樺加沙、米娜、麥德姆及風神。"], ["A dot marks a signal that starts right at the end of a member’s path.", "如集合預報成員預測在路徑終點才會發出信號，地圖會以圓點標示。"], ["Nearly all “If the path shifts” maps now use the new kind.", "幾乎所有「若路徑偏移」圖表均已更新至新版。"]]}, {"wk": "2026-11-23", "items": [["Google DeepMind’s forecasts are re-run day by day since January 2025, and “How good is it?” now opens on Google DeepMind.", "由2025年1月起，逐日重新計算 Google DeepMind 預報。「預報表現」亦改為預設顯示 Google DeepMind 的數據。"], ["“If the path shifts” now moves only the storm drawn for that member.", "「若路徑偏移」功能現只會移動所選成員所代表的熱帶氣旋，不再一併移動該成員的其他熱帶氣旋。"], ["Noul’s missing ECMWF forecasts are restored.", "補回紅霞期間缺漏的 ECMWF 預報。"], ["Each member’s estimated wind is ranked against past storms, with a link to the ranking.", "各集合預報成員的風速參考值均會與歷史熱帶氣旋比較及排名，並提供排名連結。"], ["ECMWF re-run forecasts for July to September 2025 are added.", "新增2025年7月至9月重新計算的 ECMWF 預報。"]]}, {"wk": "2026-11-16", "items": [["A new page layout, with a switch between Chinese and English at the top.", "更新網站版面，並在頁面頂部加入中英文切換功能。"], ["Finished ECMWF re-run forecasts are added every week, with a day-by-day calendar on “How good is it?”.", "ECMWF 預報完成重新計算後，會按週陸續加入網站。「預報表現」亦新增按日期瀏覽的月曆。"], ["Every run of the three live forecasts is now public.", "公開三個實時預報模式的所有歷次預報。"], ["A loading screen shows until the forecast is ready.", "預報載入期間會顯示載入畫面。"], ["The Chinese text is reviewed and rewritten.", "經審閱後，重新撰寫中文版內容。"]]}, {"wk": "2026-11-09", "items": [["A new look for the whole site.", "全面更新網站外觀。"], ["Past storms before 2008, back to 1979, are added.", "新增2008年以前的歷史個案，涵蓋年份最早追溯至1979年。"], ["Past storms show HKO’s best track with its gale, storm and hurricane circles.", "歷史個案新增天文台的最佳路徑，以及烈風、暴風和颶風風圈範圍。"], ["“How good is it?” counts every forecast, storm or not, including false alarms.", "「預報表現」新增所有預報紀錄，包括沒有熱帶氣旋的日子，並一併計算誤報次數。"], ["“If the path shifts” shows the signal a member’s storm would bring if its path moved by up to 50 km.", "新增「若路徑偏移」功能，展示個別集合預報成員的路徑偏移最多50公里時，可能對熱帶氣旋警告信號帶來的影響。"]]}, {"wk": "2026-11-02", "items": [["ECMWF forecasts since January 2025 are being re-run day by day, so the record will cover every day.", "由2025年1月起，逐日重新計算 ECMWF 預報，令預報紀錄涵蓋每一天。"], ["A Chinese map label that showed English words is fixed.", "修正地圖中文說明中中英文混雜的問題。"]]}, {"wk": "2026-10-26", "items": [["Every forecast has its own link to share.", "每次預報均新增專屬分享連結。"], ["Three views, Basic, Advanced and Expert.", "新增簡易、進階及專業三種檢視模式。"], ["Past storms open on the forecast from 2 days before the storm came closest.", "歷史個案預設顯示熱帶氣旋最接近香港前兩天的預報。"], ["Other storms in the region are drawn on the map, also when no storm threatens Hong Kong.", "地圖新增區內其他熱帶氣旋的顯示，即使它們不會對香港構成威脅亦會顯示。"], ["The tour is rewritten in plain words, in English and Chinese.", "以淺白文字重新撰寫使用指南，並同步更新中英文版本。"]]}, {"wk": "2026-10-19", "items": [["ECMWF physics forecasts come every 6 hours instead of every 12.", "ECMWF 物理模式的預報更新頻率由每12小時一次提高至每6小時一次。"], ["The page opens on Google DeepMind’s forecast, with ECMWF’s paths on its map.", "頁面預設顯示 Google DeepMind 預報，並在地圖上同步顯示 ECMWF 的預測路徑。"], ["ECMWF’s paths shown with Google DeepMind can be clicked to open that member.", "在 Google DeepMind 預報頁面中，點選 ECMWF 預測路徑即可查看相應的集合預報成員。"], ["“How good is it?” compares Google DeepMind with MET WARN too.", "「預報表現」新增 Google DeepMind 與 MET WARN 的比較。"], ["For past storms, MET WARN’s chances appear in the trend chart.", "歷史個案的趨勢圖新增 MET WARN 公布的信號機會率。"]]}, {"wk": "2026-10-12", "items": [["Past storms show HKO’s 8-station average wind and where the storm ranks.", "歷史個案新增天文台八個參考測風站的平均風速，並列出該熱帶氣旋的排名。"], ["Google DeepMind’s forecast is added, in full for past storms and as chances for today.", "新增 Google DeepMind 預報，歷史個案可查看完整預報內容，最新預報則會顯示各信號的機會率。"], ["A storm ranking page places each storm among those since 2007.", "新增「熱帶氣旋排名」頁面，將各個熱帶氣旋與2007年以來的歷史個案比較。"], ["More past forecasts are added, and the MET WARN comparison is updated every 6 hours.", "新增更多過往預報，並每6小時更新與 MET WARN 的比較。"], ["The map can be zoomed with a trackpad on a Mac.", "地圖現可在 Mac 上使用觸控板縮放。"]]}, {"wk": "2026-10-05", "items": [["The site goes public.", "網站正式公開。"], ["A Chinese version, in the Observatory’s own wording and with HKO’s storm names.", "新增中文版，採用天文台慣用的術語及熱帶氣旋名稱。"], ["A scroll-through tour explains how to read each part of the page.", "新增使用指南，逐步介紹各頁面的內容及閱讀方法。"], ["Today’s forecasts and past storms are separate, and past storms are grouped by the highest signal HKO issued.", "將最新預報與歷史個案分開顯示，歷史個案則按天文台曾發出的最高信號分類。"], ["“How good is it?” compares this site with MET WARN’s posted chances, storm by storm.", "「預報表現」新增逐個熱帶氣旋的比較，展示本網站與 MET WARN 公布的信號機會率。"]]}, {"wk": "2026-09-28", "items": [["The number of HKO’s reference stations expected to reach gale force is shown, then storm and hurricane force too.", "新增預計風力達到烈風程度的天文台參考測風站數目，之後再加入暴風及颶風程度的資料。"], ["When the AI forecast has no run for that time, the page says so clearly.", "如人工智能模式在某個預報時段沒有提供預報，頁面會明確註明。"]]}, {"wk": "2026-09-21", "items": [["The site is built. It shows the chances that HKO issues Signal No. 3, No. 8 or No. 10, from every member of ECMWF’s ensemble forecast.", "建立網站，根據 ECMWF 集合預報的各個成員，顯示天文台發出三號、八號及十號信號的機會率。"], ["Each member shows the signal it expects over time, raised and lowered in the order HKO uses.", "按時間列出各集合預報成員預測的信號，並按照天文台的信號升降次序排列。"], ["On the map you can pick one member, drag, zoom and play the storm’s movement.", "地圖新增個別成員的選取功能，並支援拖曳、縮放及播放熱帶氣旋移動路徑。"], ["Past storms of 2025 are added as examples, Wutip, Wipha, Tapah and Ragasa, with the signals HKO actually issued.", "加入2025年的歷史個案作示例，包括蝴蝶、韋帕、塔巴及樺加沙，並列出天文台實際發出的信號。"], ["ECMWF’s AI forecast is added beside its physics forecast.", "新增 ECMWF 人工智能模式預報，與物理模式預報並列顯示。"]]}];
+ const ZH=/^zh/.test(document.documentElement.lang||""), MO=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+ const wk=s=>{const a=new Date(s+"T00:00:00Z"), b=new Date(a.getTime()+6*864e5);
+  return ZH?`${a.getUTCFullYear()}年${a.getUTCMonth()+1}月${a.getUTCDate()}日至${b.getUTCMonth()+1}月${b.getUTCDate()}日`
+   :`${a.getUTCDate()} ${MO[a.getUTCMonth()]} – ${b.getUTCDate()} ${MO[b.getUTCMonth()]} ${b.getUTCFullYear()}`};
+ const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+ document.getElementById("upd").innerHTML=U.map(w=>`<section><h2>${wk(w.wk)}</h2><ol>${w.items.map(i=>`<li>${esc(ZH?i[1]:i[0])}</li>`).join("")}</ol></section>`).join("");
+})();
+</script>
+<script src="credits.js"></script>
+<script>(function(){var a=document.getElementById("langsw");if(!a)return;if(window.top!==window.self){a.style.display="none";return}a.href=a.getAttribute("href")+location.search+location.hash;a.addEventListener("click",function(){try{localStorage.setItem("hk_lang","zh")}catch(e){}})})();</script></body>
+</html>
